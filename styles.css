@@ -1,0 +1,158 @@
+body {
+  font-family: sans-serif;
+  background: #fff8f7;
+  padding: 20px;
+  text-align: center;
+}
+
+section {
+  border: 2px solid #000;
+  background-color: white;
+}
+
+/* Felles for alle bokser */
+.box {
+  background-color: crimson;
+  width: 100px;
+  height: 100px;
+}
+
+.tall {
+  height: 80px;
+}
+
+.small {
+  height: 20px;
+}
+
+/* For hver seksjon med ulike flex egenskaper */
+.sectionOne {
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.sectionTwo {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sectionThree {
+  height: 100vh;
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 10px;
+}
+
+.sectionFour {
+  height: 100vh;
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 10px;
+}
+
+.sectionFive {
+  height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.sectionSix {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sectionSeven {
+  height: 100vh;
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.sectionNine {
+  height: 100vh;
+  display: flex;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.sectionTen {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.sectionEleven {
+  height: 100vh;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.sectionTwelve {
+  height: 100vh;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.sectionThirteen {
+  height: 100vh;
+  display: flex;
+  justify-content: space-around;
+  gap: 10px;
+}
+
+.sectionFourteen {
+  height: 100vh;
+  display: flex;
+  justify-content: space-evenly;
+  gap: 10px;
+}
+
+.sectionFifteen {
+  height: 100vh;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: 10px;
+}
+
+.sectionSixteen {
+  height: 100vh;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: space-around;
+  gap: 10px;
+}
+
+.sectionSeventeen {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.sectionEighteen {
+  height: 100vh;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.sectionNineteen {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
